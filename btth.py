@@ -1,0 +1,17 @@
+import random 
+name = input("nhập tên bệnh nhân")
+gender = input("nhập giới tính nam/ nữ")
+year = int(input("nhập năm sinh"))
+phone = int(input("nhập số điện thoại"))
+email = input("nhập email ")
+tt = input("nhập triệu chứng")
+chiphi = float(input("Nhập chi phí"))
+maBN = "BN" + str(year) + str(random.randint(100,999)) 
+
+print("tên bệnh nhân" , name ,type(name)) 
+print("giới tính" , gender , type(gender)) 
+print("năm sinh " ,year , type(year)) 
+print("phone" , phone , type(phone))
+print("triệu chứng" , tt , type(tt)) 
+print("chi phí khám" , chiphi , type(chiphi))
+print("mã bệnh nhân" ,maBN , type(maBN))
